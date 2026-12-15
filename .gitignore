@@ -1,0 +1,10 @@
+.env
+.env.local
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+*.db-shm
+*.db-wal
+/bds_market.db
+/memory-tool.db
